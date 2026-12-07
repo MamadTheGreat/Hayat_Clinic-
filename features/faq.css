@@ -1,0 +1,12 @@
+﻿.faq { background: var(--paper); }
+.faq-grid { display: grid; grid-template-columns: .78fr 1.22fr; gap: 70px; }
+.faq-heading h2 { font-size: clamp(2rem, 3.5vw, 2.8rem); }
+.faq-heading > p:not(.eyebrow) { max-width: 330px; color: var(--muted); font-size: .88rem; }
+.faq-list details { border-bottom: 1px solid var(--line); }
+.faq-list details:first-child { border-top: 1px solid var(--line); }
+.faq-list summary { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; cursor: pointer; list-style: none; color: var(--forest-deep); font-size: .92rem; font-weight: 700; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: "+"; width: 27px; height: 27px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid #b8c9bc; border-radius: 50%; color: var(--forest-soft); font-size: 1.1rem; font-weight: 400; }
+.faq-list details[open] summary::after { content: "−"; color: var(--forest); background: var(--leaf-pale); border-color: var(--leaf-pale); }
+.faq-list details p { max-width: 600px; margin: -2px 46px 22px 0; color: var(--muted); font-size: .84rem; }
+@media (max-width: 760px) { .faq-grid { grid-template-columns: 1fr; gap: 30px; } }

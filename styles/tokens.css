@@ -1,0 +1,21 @@
+﻿:root {
+  color-scheme: light;
+  --forest: #123a2e;
+  --forest-deep: #0b2b22;
+  --forest-soft: #1d5140;
+  --leaf: #9edb3d;
+  --leaf-pale: #d9f0ac;
+  --paper: #f7f6f0;
+  --white: #fffefa;
+  --ink: #19251f;
+  --muted: #68766e;
+  --line: #dfe5dc;
+  --warm: #e9ede3;
+  --font: "IRANYekan", "Vazirmatn", Tahoma, "Segoe UI", sans-serif;
+  --page-width: 1160px;
+  --radius-card: 22px;
+  --shadow-soft: 0 20px 55px rgb(11 43 34 / 10%);
+}
+
+
+

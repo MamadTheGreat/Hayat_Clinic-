@@ -1,0 +1,11 @@
+﻿.site-footer { color: #c9d6cc; background: #0b2b22; }
+.footer-inner { min-height: 114px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.brand-footer .brand-name strong { color: var(--white); }
+.brand-footer .brand-name small { color: #a9bcad; }
+.brand-footer .brand-mark { width: 43px; height: 58px; overflow: hidden; border: 0; border-radius: 20px; background: var(--paper); }
+.footer-inner > p { margin: 0; color: #a9bcad; font-size: .76rem; }
+.back-top { display: inline-flex; align-items: center; gap: 10px; color: #dce7dd; font-size: .78rem; }
+.back-top span { color: var(--leaf); font-size: 1rem; }
+.footer-bottom { min-height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 16px; border-top: 1px solid rgb(255 255 255 / 12%); color: #8fa596; font-size: .68rem; }
+@media (max-width: 680px) { .footer-inner { align-items: flex-start; flex-direction: column; padding-block: 25px; gap: 14px; } .footer-bottom { font-size: .62rem; } }
+

@@ -1,0 +1,12 @@
+﻿.visit-path { overflow: hidden; color: var(--white); background: var(--forest-deep); }
+.path-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 90px; align-items: center; }
+.path-heading h2 { margin: 0; font-size: clamp(2.25rem, 4vw, 3.35rem); line-height: 1.45; letter-spacing: -.045em; }
+.path-heading > p:not(.eyebrow) { max-width: 440px; margin: 19px 0 24px; color: #c3d2c7; font-size: .9rem; }
+.path-steps { position: relative; display: grid; }
+.path-steps::before { content: ""; position: absolute; inset-block: 25px; inset-inline-start: 24px; width: 1px; background: rgb(217 240 172 / 28%); }
+.path-step { position: relative; display: grid; grid-template-columns: 50px 1fr; align-items: start; gap: 19px; padding-block: 20px; }
+.path-step + .path-step { border-top: 1px solid rgb(255 255 255 / 12%); }
+.step-mark { width: 49px; height: 49px; position: relative; z-index: 1; display: grid; place-items: center; border: 1px solid rgb(217 240 172 / 40%); border-radius: 50%; color: var(--leaf); background: var(--forest-deep); font-size: 1.1rem; font-weight: 700; }
+.path-step h3 { margin: 0; font-size: 1.03rem; }
+.path-step p { margin: 4px 0 0; color: #b8c9bc; font-size: .81rem; }
+@media (max-width: 760px) { .path-grid { grid-template-columns: 1fr; gap: 38px; } }
